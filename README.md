@@ -20,6 +20,12 @@ works, the UI renders each step live:
 …and the task list on screen updates as the tools run — proving the agent *acts*,
 not just talks.
 
+## Screenshot
+
+<p align="center">
+  <img src="screenshot/Screenshot.png" alt="Smart Task Agent app screenshot" width="320"/>
+</p>
+
 ---
 
 ## The three MCP roles, in one project
