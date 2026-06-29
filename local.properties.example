@@ -1,0 +1,12 @@
+# Copy this file to `local.properties` and fill in the values.
+# `local.properties` is git-ignored, so secrets never enter version control.
+
+# Path to your Android SDK (Android Studio sets this automatically).
+sdk.dir=/Users/you/Library/Android/sdk
+
+# OPTIONAL: Google Gemini API key.
+# Get one at https://aistudio.google.com/app/apikey
+#
+# If this is left empty (or the line is removed), the app still runs end-to-end
+# using the built-in rule-based "Offline" brain. No key is required for the demo.
+GEMINI_API_KEY=
